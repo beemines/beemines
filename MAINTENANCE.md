@@ -1,6 +1,6 @@
 # Profile maintenance
 
-The README uses standalone SVG assets, including a typing banner and a bee that visits real contribution dates. Light and dark assets follow the reader's GitHub theme. There is no JavaScript in the README.
+The README uses standalone minimalist SVG assets: a 2×2 activity card, a donut ring chart for most used languages, and a pixel snake animation that eats real contribution dates. Light and dark assets follow the reader's GitHub theme. There is no JavaScript in the README.
 
 `Refresh profile` runs every six hours, on relevant source changes, or manually from Actions. GitHub may delay scheduled runs. It uses the repository's built-in `GITHUB_TOKEN`; no personal access token is stored here.
 

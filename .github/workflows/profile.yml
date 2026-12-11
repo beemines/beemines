@@ -9,7 +9,6 @@ on:
     paths:
       - 'scripts/**'
       - 'selected-contributions.json'
-      - 'assets/forest-background.png'
       - '.github/workflows/profile.yml'
 
 permissions:
